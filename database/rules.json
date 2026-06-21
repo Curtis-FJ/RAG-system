@@ -1,0 +1,47 @@
+[
+    {
+        "id": "Rule-1",
+        "content": "禁止电动两轮车进入单元楼大厅及电梯",
+        "category": "车辆管理",
+        "time_range": "00:00-24:00", 
+        "location_tags": ["电梯", "大厅"],
+        "target_objects": ["电动两轮车"],
+        "severity": "HIGH"
+    },
+    {
+        "id": "Rule-2", 
+        "content": "深夜23点至次日6点，禁止外来人在小区逗留",
+        "category": "人员管理",
+        "time_range": "23:00-06:00",
+        "location_tags": ["小区道路", "花园"],
+        "target_objects": ["人"],
+        "severity": "MEDIUM"
+    },
+    {
+        "id": "Rule-3", 
+        "content": "消防通道禁止堆放杂物或停汽车",
+        "category": "消防安全",
+        "time_range": "00:00-24:00",
+        "location_tags": ["消防通道"],
+        "target_objects": ["杂物", "汽车"],
+        "severity": "CRITICAL"
+    },
+    {
+        "id": "Rule-4", 
+        "content": "十字路口禁止汽车出现",
+        "category": "道路安全",
+        "time_range": "00:00-24:00",
+        "location_tags": ["十字路口"],
+        "target_objects": ["汽车"],
+        "severity": "CRITICAL"
+    },
+    {
+        "id": "Rule-5", 
+        "content": "十字路口禁止人出现",
+        "category": "道路安全",
+        "time_range": "00:00-24:00",
+        "location_tags": ["十字路口"],
+        "target_objects": ["人"],
+        "severity": "CRITICAL"
+    }
+]

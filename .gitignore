@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+security_rules_db/
+results/
+weights/
+*.pt
+*.onnx
+embedding_cache.db
+agent_memory.db
+
+# 内部/个人文档（不公开）
+RAG-system项目文档.md
+
+# YOLO 原始仓库（非本项目代码，归档于此）
+YOLO/
